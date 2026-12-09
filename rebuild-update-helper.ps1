@@ -2,6 +2,7 @@
 <#
   Amith M's rebuilding a PS5 fake-package update for a different base helper for Windows (Poweshell)
   Steps 1-5 of NOOBS.md (see https://github.com/amithm3/ps5-fpkg-update-rebuild/blob/main/NOOBS.md), automated.
+  Requires Python 3
   @author: pustal @ https://github.com/pustal/PS5-SCRIPTS/
   
   Usage:
